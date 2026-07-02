@@ -8,7 +8,7 @@
 > [!NOTE]
 > 本项目正在开发中，欢迎大家参与贡献。
 
-我们致力于量化知识的**开源**与**汉化**，打破国内外量化金融行业信息差。¶
+我们致力于量化知识的**开源**与**汉化**，打破国内外量化金融行业信息差。
 
 We are committed to the open-sourcing and localization of quantitative knowledge, aiming to bridge the information gap between the domestic and international quantitative finance industries.
 
